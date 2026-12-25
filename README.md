@@ -1,5 +1,9 @@
 # Nail Strike Optimizer
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://nail-strike-optimizer-jp4g2ncvyosl654khaltva.streamlit.app/)
+
+**Live Demo:** [nail-strike-optimizer-jp4g2ncvyosl654khaltva.streamlit.app](https://nail-strike-optimizer-jp4g2ncvyosl654khaltva.streamlit.app/)
+
 A Python physics simulation, parallel parameter optimizer, and interactive Streamlit dashboard for finding the optimal nail geometry, strike angle, and hammer-face impact offset when driving a nail into a fixed wooden plank.
 
 ## Features
